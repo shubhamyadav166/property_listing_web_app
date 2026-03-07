@@ -15,6 +15,7 @@ import ScrollToTop from './ScrollToTop'
 import Thankyou from './pages/Thankyou'
 import AccordingToLocation from './pages/AccordingToLocation'
 import SignUp from './pages/SignUp'
+import SignIn from './pages/SignIn'
 
 
 function App() {
@@ -39,6 +40,7 @@ function App() {
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/thank-you" element={<Thankyou />} />
           <Route path="/signup" element={<SignUp />} />
+          <Route path="/signin" element={<SignIn />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
